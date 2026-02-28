@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SYSTECH GROUP</title>
+</head>
+<body>
+    <p>Even Number : <span id="evennum"></span></p>
+    <script>
+        const mynumbers = [3,6,7,9,10,11,28];
+        document.getElementById("evennum").innerHTML = mynumbers.filter(even);
+        function even(x)
+        {
+            return x%2 == 0;
+        }
+    </script>
+</body>
+</html>

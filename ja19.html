@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SYSTECH GROUP</title>
+</head>
+<body>
+    <p>Find Sum Of Number : <span id="Sum"></span></p>
+    <script>
+        const numbers = [45,93,28];
+        let sum = 0;
+        numbers.forEach(findSum);
+        function findSum(x)
+        {
+            sum += x;
+        }
+        document.getElementById("Sum").innerHTML = sum;
+    </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SYSTECH GROUP</title>
+</head>
+<body>
+    <p>Current Date and Time: <span id="res"></span></p>
+    <script>
+        const d = new Date();
+        let yyyy = d.getFullYear();
+        let mn = d.getMonth() + 1;
+        let dd = d.getDate();
+        let hh = d.getHours();
+        let min = d.getMinutes();
+        let ss = d.getSeconds();
+        if(mn<10)
+        mn = '0' + mn;
+        if(dd<10)
+        dd = '0' + dd;
+        if(hh<10)    
+            hh = '0' + hh;
+        if(min<10) 
+            min = '0' + min;
+        if(ss<10)
+            ss = '0' + ss;
+        let apm = hh<12 ? 'AM' : 'PM' ;
+        hh = hh % 12;
+        let dt = dd + '-' + mn + '-' + yyyy + ' ' + hh + ':' + min + ':' + ss + ' ' + apm;
+        document.getElementById("res").innerHTML = dt;
+    </script>
+</body>
+</html>
